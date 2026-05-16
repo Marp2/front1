@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 95%;
+  margin: 20px auto;
+}
+
+h1 {
+  color: #333;
+}
+
+.subtitulo {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.estado-cargando {
+  color: blue;
+  margin: 15px 0;
+}
+
+.estado-error {
+  color: red;
+  margin: 15px 0;
+}
+
+.contador {
+  margin: 15px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+table th,
+table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #f2f2f2;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
